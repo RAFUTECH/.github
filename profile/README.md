@@ -37,6 +37,7 @@ Nous accompagnons les PME et ETI françaises dans leur transformation numérique
 ## 📬 Contact
 
 - 🌐 Site web : *bientôt disponible*
+- 💼 [LinkedIn](https://www.linkedin.com/company/rafutech/)
 - 📧 [sassiahmed2333@gmail.com](mailto:sassiahmed2333@gmail.com)
 - 📍 France
 
